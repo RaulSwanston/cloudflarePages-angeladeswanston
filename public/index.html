@@ -1,12 +1,60 @@
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Hello, World!</title>
-	</head>
-	<body>
-		<h1 id="heading">Hello, World!</h1>
-		<p>This page comes from a static asset stored at `public/index.html` as configured in `wrangler.jsonc`.</p>
-	</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello, World!</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="navbar">
+        <div class="logo">
+          <a href="#">Serapth</a>
+        </div>
+        <nav class="menu">
+          <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Pages</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </nav> <!-- Fin de menu -->
+      </div> <!-- Fin de navbar -->
+
+      <div class="hero">
+        <div class="hero-text">
+          <h2>MENTAL HEALTH & THERAPY</h2>
+          <h1>A safe space for healing & growth.</h1>
+          <p>Serapth services provide a holistic approach to emotional well-being, offering a range of therapies tailored to individual needs.</p>
+          <div class="hero-buttons">
+            <a href="#" class="btn btn-primary">Anotarse al libro</a>
+            <a href="#" class="btn btn-secondary">Explorar más</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="img/01-workout.svg" alt="Mental Health Therapy" class="animated-image">
+          <img src="img/02-mint-tea.svg" alt="Mental Health Therapy - Meditation" class="animated-image">
+          <img src="img/03-playing-fetch.svg" alt="Mental Health Therapy - Reading" class="animated-image">
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <article>
+        </article>
+      </section>
+    </main>
+
+    <aside>
+      <!-- Sidebar content will go here -->
+    </aside>
+
+    <footer>
+      <!-- Footer content will go here -->
+    </footer>
+  </body>
 </html>

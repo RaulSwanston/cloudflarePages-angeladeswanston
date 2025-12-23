@@ -1,0 +1,188 @@
+/* Esta paleta de colores pertenece al proyecto de diseño 'Serapth' */
+:root {
+  --berenjena-oscuro: #5D5471;
+  --blanco-almendra: #FDF4E2;
+  --blanco-crema: #FFFDF9;
+  --blanco-hueso: #FEF8ED;
+  --blanco: #FFFFFF;
+  --crema-claro: #FDF1DC;
+  --gris-azulado: #A29DAB;
+  --gris-claro: #E8E5E6;
+  --lavanda-claro: #BDBFFF;
+  --lavanda-intenso: #8D91FF;
+  --lavanda-muy-claro: #ECEDFF;
+  --lavanda-palido: #D4D6FF;
+  --lavanda: #9DA0FF;
+  --melocoton-claro: #FADFAD;
+  --melocoton-muy-claro: #FCE8C4;
+  --melocoton: #F9D490;
+  --morado-casi-negro: #0D071F;
+  --morado-muy-oscuro: #170C36;
+  --mostaza-claro: #F7C974;
+  --negro-azulado: #05030C;
+  --negro: #000000;
+  --transparente: #FFFFFF00;
+}
+
+*{box-sizing: border-box;}
+
+body {
+  font-family: sans-serif;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, var(--crema-claro) 50%, var(--lavanda-claro));
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  /* background-color: var(--blanco); */
+  background-color: transparent;
+  transition: all .3s ease-in-out;
+  z-index: 100;
+}
+.navbar:hover{
+  background-color: rgba(255, 255, 255, .5);
+  box-shadow: 0em -.02em .2em var(--gris-azulado);
+}
+
+.navbar .logo a {
+  text-decoration: none;
+  color: var(--morado-muy-oscuro);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: none; /* Hidden on mobile */
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--berenjena-oscuro);
+}
+ 
+
+.hero {
+  flex-grow: 1; 
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 2rem;
+  align-items: center;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin: 0;
+  color: var(--morado-muy-oscuro);
+}
+
+.hero-text h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: var(--berenjena-oscuro);
+  margin: 0;
+}
+
+.hero-text p {
+  color: var(--berenjena-oscuro);
+  line-height: 1.5;
+}
+
+.hero-buttons {
+  margin-top: 2rem;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  margin-right: 1rem;
+}
+
+.btn-primary {
+  background-color: var(--melocoton-claro);
+  color: var(--morado-muy-oscuro);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--morado-muy-oscuro);
+  border: 1px solid var(--morado-muy-oscuro);
+}
+
+.hero-image {
+  position: relative;
+  background-color: red;
+  align-self: flex-end;
+}
+
+.animated-image {
+  position: absolute;
+  bottom: 0em;
+  left: 0;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: auto;
+  opacity: 0;
+  animation: fadeImages 15s infinite;
+}
+
+.animated-image:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.animated-image:nth-child(2) {
+  animation-delay: 5s;
+}
+
+.animated-image:nth-child(3) {
+  animation-delay: 10s;
+}
+
+@keyframes fadeImages {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  33.33% {
+    opacity: 1;
+  }
+  43.33% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+
+/* Desktop styles */
+@media (min-width: 768px) {
+  .nav-links {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: repeat(auto-fill, minmax(40vw, 1fr));
+  }
+}
